@@ -1,0 +1,10 @@
+# Requirements for YantraFlow Edge AI (Python Environment)
+# Install via: pip install -r requirements.txt
+
+numpy==1.24.0
+opencv-python==4.8.0.76
+
+# For Jetson/Edge TPUs, use system PyCUDA/TensorRT libraries 
+# or specific wheels. Do not run pip install on them directly on x86 unless simulating.
+# tensorrt==8.6.1
+# pycuda==2022.2.2
